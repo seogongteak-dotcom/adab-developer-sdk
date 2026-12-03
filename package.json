@@ -6,6 +6,6 @@
   "license": "MIT",
   "engines": { "node": ">=22" },
   "exports": "./src/client.mjs",
-  "scripts": { "test": "node --test", "demo": "node examples/demo.mjs", "mcp": "node examples/mcp.mjs" },
+  "scripts": { "test": "node --test", "catalog": "node examples/catalog.mjs", "demo": "node examples/demo.mjs", "mcp": "node examples/mcp.mjs" },
   "dependencies": { "@modelcontextprotocol/sdk": "1.32.2", "zod": "4.6.7" }
 }

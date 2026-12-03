@@ -1,6 +1,8 @@
-# ADAB Developer SDK
+# ADAB — SDK and MCP for Android Mobile AI Agents
 
-ADAB (Android Device AI Bridge) provides a public Android capability catalog, a server-side JavaScript client for the ADAB Business API, and a Binder integration example for Android app developers. The Business API uses its own project credentials, usage limits, and statements. An ADAB consumer subscription is separate.
+ADAB (Android Device AI Bridge) is an SDK for building Android mobile AI agents and integrating Android app capabilities with AI tools. Browse Android operations offline, connect an MCP client to a scoped project, or expose your own app features through Android Binder. For example, look up the API level for opening a camera app, or submit a vibration job to a registered, permitted executor. The installed executor determines which actions can actually run.
+
+[Start locally](#try-it-locally) · [Hosted pricing](PRICING.md) · [한국어](README.ko.md)
 
 | Resource | Purpose |
 | --- | --- |
@@ -13,7 +15,7 @@ ADAB (Android Device AI Bridge) provides a public Android capability catalog, a 
 
 ## Try it locally
 
-Clone the repository and run `npm ci` followed by `npm test` with Node.js 22 or later. Tests use synthetic responses and require no ADAB credentials.
+Clone the repository with Node.js 22 or later. Run `npm run catalog -- camera` to search the local catalog by capability ID, English name, or category without network access or credentials. Run `npm ci` followed by `npm test` to try the SDK and local MCP tests with synthetic responses.
 
 The [hosted sandbox health endpoint](https://sandbox-api.adab.work/healthz) is public. Authenticated requests and job delivery require a provisioned project. Open a [sandbox access request](https://github.com/seogongteak-dotcom/adab-developer-sdk/issues/new/choose) with your intended integration and capability IDs. Keep credentials and private project material out of public issues. The free pilot supports up to 10 organizations at once. Each organization has 14 days of access and a monthly limit of up to 100 successful compatibility queries and 20 accepted job requests across its projects. Accepted jobs use the sandbox allowance even if the execution later fails. Sandbox activity carries no ADAB usage charges.
 
@@ -30,4 +32,4 @@ To use the example with a stdio-capable MCP client, install dependencies with `n
 
 Keep credentials on your backend or dedicated executor. Jobs accept a capability ID and return bounded status fields. The Business API carries no camera frames, contacts, text bodies, files, or device credentials belonging to the consumer product. A catalog entry says nothing about whether a particular executor supports it.
 
-This SDK and its catalog snapshot are available under the [MIT License](LICENSE). An API credential is issued separately.
+This SDK and its catalog snapshot are available under the [MIT License](LICENSE). See [developer hosting prices and quotes](PRICING.md) for hosted service after the free trial.

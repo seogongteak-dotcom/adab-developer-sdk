@@ -1,0 +1,29 @@
+name: ADAB Developer Hosting quote
+description: Request an ADAB-hosted API quote as an individual developer or a team
+title: "[Hosted quote] "
+body:
+  - type: markdown
+    attributes:
+      value: "This request is public. Share a project name you can disclose and approximate volumes. Keep billing details, contact information, credentials, and customer data out of public issues."
+  - type: input
+    id: public_project
+    attributes:
+      label: Public project name
+    validations:
+      required: true
+  - type: dropdown
+    id: applicant
+    attributes:
+      label: Applicant
+      options:
+        - Individual developer
+        - Team or company
+    validations:
+      required: true
+  - type: textarea
+    id: volume
+    attributes:
+      label: Expected use
+      description: "Estimate monthly compatibility checks, job requests and active executors. Approximate volumes are enough to start."
+    validations:
+      required: true
