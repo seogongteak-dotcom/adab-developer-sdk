@@ -1,0 +1,1477 @@
+{
+  "version": "8b34780671b6fa595e796e6bba6c8c849717c865ea2ecd91ba3317dfe325bf8f",
+  "base_api": 36,
+  "categories": [
+    {
+      "id": "device_os",
+      "name": "Device and OS"
+    },
+    {
+      "id": "apps_intents_settings",
+      "name": "Apps, intents and settings"
+    },
+    {
+      "id": "files_storage",
+      "name": "Files and storage"
+    },
+    {
+      "id": "documents",
+      "name": "Documents and editing"
+    },
+    {
+      "id": "photos_video_media",
+      "name": "Photos, video and media"
+    },
+    {
+      "id": "camera_microphone",
+      "name": "Camera and microphone"
+    },
+    {
+      "id": "display_input",
+      "name": "Display and input"
+    },
+    {
+      "id": "audio_output",
+      "name": "Audio and playback"
+    },
+    {
+      "id": "wifi_bluetooth_cellular",
+      "name": "Wi-Fi, Bluetooth and mobile network"
+    },
+    {
+      "id": "nfc",
+      "name": "NFC"
+    },
+    {
+      "id": "usb",
+      "name": "USB"
+    },
+    {
+      "id": "uwb",
+      "name": "UWB"
+    },
+    {
+      "id": "vpn",
+      "name": "VPN"
+    },
+    {
+      "id": "wifi_direct",
+      "name": "Wi-Fi Direct"
+    },
+    {
+      "id": "location_sensors",
+      "name": "Location and sensors"
+    },
+    {
+      "id": "battery_power",
+      "name": "Battery and power"
+    },
+    {
+      "id": "background_jobs",
+      "name": "Background jobs"
+    },
+    {
+      "id": "media_projection",
+      "name": "Screen capture and sharing"
+    },
+    {
+      "id": "casting_audio_routes",
+      "name": "Casting and audio routes"
+    },
+    {
+      "id": "alarms_fgs",
+      "name": "Alarms and foreground services"
+    },
+    {
+      "id": "notifications",
+      "name": "Notifications"
+    },
+    {
+      "id": "contacts_calendar_calls_sms",
+      "name": "Contacts, calendar, calls and messages"
+    },
+    {
+      "id": "permissions_privacy_accounts_clipboard_accessibility",
+      "name": "Permissions, security, accounts and clipboard"
+    },
+    {
+      "id": "default_roles_notification_access_battery_optimization",
+      "name": "Default app roles and special access"
+    },
+    {
+      "id": "device_admin_work_profiles",
+      "name": "Device management and work profiles"
+    },
+    {
+      "id": "samsung_dex",
+      "name": "Samsung DeX"
+    },
+    {
+      "id": "samsung_spen",
+      "name": "Samsung S Pen"
+    },
+    {
+      "id": "samsung_knox",
+      "name": "Samsung Knox"
+    },
+    {
+      "id": "health",
+      "name": "Health data"
+    },
+    {
+      "id": "accessibility_user_features",
+      "name": "Accessibility"
+    },
+    {
+      "id": "security_boundaries",
+      "name": "Security and control boundaries"
+    },
+    {
+      "id": "vehicle_extensions",
+      "name": "Official vehicle integrations"
+    },
+    {
+      "id": "partner_app_extensions",
+      "name": "Partner apps and equipment"
+    }
+  ],
+  "entries": [
+    {
+      "id": "android.device.os_info",
+      "name": "OS, API level and device model",
+      "category": "device_os",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.apps.launch",
+      "name": "Open a selected app",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.settings.open",
+      "name": "Hand off to Android settings",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.files.select",
+      "name": "Open the system document picker",
+      "category": "files_storage",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.media.select",
+      "name": "Select photos or videos",
+      "category": "photos_video_media",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.camera.capture",
+      "name": "Capture a photo after confirmation",
+      "category": "camera_microphone",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.audio.record",
+      "name": "Record audio after confirmation",
+      "category": "camera_microphone",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.window.metrics",
+      "name": "Read current window dimensions",
+      "category": "display_input",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.input.stylus",
+      "name": "Read stylus input in ADAB",
+      "category": "display_input",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.network.observe",
+      "name": "Check network connection status",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.bluetooth.connect",
+      "name": "Connect to a selected Bluetooth device",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.nfc.read_ndef",
+      "name": "Read an NFC tag held nearby",
+      "category": "nfc",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.usb.open",
+      "name": "Open a selected USB device",
+      "category": "usb",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.uwb.range",
+      "name": "Measure distance to an approved UWB peer",
+      "category": "uwb",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.vpn.prepare",
+      "name": "Open the VPN consent screen",
+      "category": "vpn",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.wifi_direct.discover",
+      "name": "Find nearby Wi-Fi Direct devices",
+      "category": "wifi_direct",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.location.current",
+      "name": "Read current location for an approved purpose",
+      "category": "location_sensors",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.sensors.sample",
+      "name": "Read a short sample from approved sensors",
+      "category": "location_sensors",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.power.observe",
+      "name": "Check battery and power state",
+      "category": "battery_power",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.jobs.schedule",
+      "name": "Schedule a limited background job",
+      "category": "background_jobs",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.projection.start",
+      "name": "Start a confirmed screen-sharing session",
+      "category": "media_projection",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.cast.pick_route",
+      "name": "Choose a media output route",
+      "category": "casting_audio_routes",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.audio.communication_route",
+      "name": "Switch audio routing for an ADAB call",
+      "category": "casting_audio_routes",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.alarms.schedule_exact",
+      "name": "Request a confirmed exact alarm",
+      "category": "alarms_fgs",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.fgs.start",
+      "name": "Start an approved foreground service",
+      "category": "alarms_fgs",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.notifications.post",
+      "name": "Post an ADAB notification",
+      "category": "notifications",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.contacts.select",
+      "name": "Select a contact on this device",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.calendar.insert_handoff",
+      "name": "Open an event review screen",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.calls.dial_handoff",
+      "name": "Show a number in the Phone app",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.sms.compose_handoff",
+      "name": "Open an unsent SMS draft",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.permissions.request",
+      "name": "Request the selected Android permission",
+      "category": "permissions_privacy_accounts_clipboard_accessibility",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.accounts.choose",
+      "name": "Open the account picker",
+      "category": "permissions_privacy_accounts_clipboard_accessibility",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.clipboard.write",
+      "name": "Copy reviewed text to the clipboard",
+      "category": "permissions_privacy_accounts_clipboard_accessibility",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.accessibility.settings",
+      "name": "Open accessibility settings",
+      "category": "permissions_privacy_accounts_clipboard_accessibility",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.roles.request",
+      "name": "Request a default app role",
+      "category": "default_roles_notification_access_battery_optimization",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.notification_access.settings",
+      "name": "Open notification access settings",
+      "category": "default_roles_notification_access_battery_optimization",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.battery_optimization.settings",
+      "name": "Open battery optimization settings",
+      "category": "default_roles_notification_access_battery_optimization",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.enterprise.owner_status",
+      "name": "Read ADAB administrator or work-profile status",
+      "category": "device_admin_work_profiles",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.privileged.hidden_control",
+      "name": "Hidden or root-level system control",
+      "category": "device_admin_work_profiles",
+      "minimum_api": 36,
+      "access": "inaccessible"
+    },
+    {
+      "id": "samsung.dex.manual_handoff",
+      "name": "Open manual Samsung DeX setup",
+      "category": "samsung_dex",
+      "minimum_api": 36,
+      "access": "manufacturer_restricted"
+    },
+    {
+      "id": "samsung.spen.remote_events",
+      "name": "Check candidate S Pen button and gesture support",
+      "category": "samsung_spen",
+      "minimum_api": 36,
+      "access": "manufacturer_restricted"
+    },
+    {
+      "id": "samsung.knox.policy_extension",
+      "name": "Check candidate Samsung Knox policies",
+      "category": "samsung_knox",
+      "minimum_api": 36,
+      "access": "manufacturer_restricted"
+    },
+    {
+      "id": "android.device.features",
+      "name": "Check available hardware features",
+      "category": "device_os",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.device.locale",
+      "name": "Read language, locale and time zone",
+      "category": "device_os",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.device.clock",
+      "name": "Read current and elapsed time",
+      "category": "device_os",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.device.memory",
+      "name": "Read memory state and limits",
+      "category": "device_os",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.device.configuration",
+      "name": "Read device form factor and configuration",
+      "category": "device_os",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.apps.available_handlers",
+      "name": "Find apps that can handle a requested action",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.apps.own_version",
+      "name": "Read ADAB version and configuration",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.apps.pick_target",
+      "name": "Choose an app for an action",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.apps.install_handoff",
+      "name": "Open the package installer",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.apps.uninstall_handoff",
+      "name": "Open the app removal screen",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.settings.wifi_handoff",
+      "name": "Open Wi-Fi settings",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.settings.bluetooth_handoff",
+      "name": "Open Bluetooth settings",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.settings.accessibility_handoff",
+      "name": "Show the Android accessibility settings screen",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.settings.display_handoff",
+      "name": "Open display settings",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.settings.privacy_handoff",
+      "name": "Open privacy settings",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.settings.app_details_handoff",
+      "name": "Open app information and permission settings",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.files.metadata",
+      "name": "Read metadata and MIME type for a selected document",
+      "category": "files_storage",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.files.read",
+      "name": "Read a selected document",
+      "category": "files_storage",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.files.list_tree",
+      "name": "Browse a selected folder",
+      "category": "files_storage",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.files.storage_capacity",
+      "name": "Check free space at an approved storage location",
+      "category": "files_storage",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.files.create",
+      "name": "Create a document in the specified location",
+      "category": "files_storage",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.files.copy",
+      "name": "Copy a selected file",
+      "category": "files_storage",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.files.move",
+      "name": "Move a selected file",
+      "category": "files_storage",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.files.rename",
+      "name": "Rename a selected file",
+      "category": "files_storage",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.files.delete",
+      "name": "Delete a selected file",
+      "category": "files_storage",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.documents.inspect",
+      "name": "Inspect a document’s structure and text",
+      "category": "documents",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.documents.preview",
+      "name": "Preview document changes",
+      "category": "documents",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.documents.edit_text",
+      "name": "Edit document text",
+      "category": "documents",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.documents.edit_table",
+      "name": "Edit a selected sheet and range in a workbook",
+      "category": "documents",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.documents.fill_pdf",
+      "name": "Fill a supported PDF form",
+      "category": "documents",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.documents.export",
+      "name": "Export to a supported document format",
+      "category": "documents",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.media.metadata",
+      "name": "Read photo, video or audio metadata",
+      "category": "photos_video_media",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.media.thumbnail",
+      "name": "Create a media thumbnail",
+      "category": "photos_video_media",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.media.export",
+      "name": "Export media owned by ADAB",
+      "category": "photos_video_media",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.media.edit_photo",
+      "name": "Resize, rotate or crop a photo",
+      "category": "photos_video_media",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.media.edit_video",
+      "name": "Trim or convert a video",
+      "category": "photos_video_media",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.media.edit_audio",
+      "name": "Trim or convert audio",
+      "category": "photos_video_media",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.camera.configure_capture",
+      "name": "Select camera and capture settings",
+      "category": "camera_microphone",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.camera.record_video",
+      "name": "Record a video",
+      "category": "camera_microphone",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.camera.flashlight",
+      "name": "Switch the flashlight on or off",
+      "category": "camera_microphone",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.audio.record_stop",
+      "name": "Stop ADAB audio recording",
+      "category": "camera_microphone",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.audio.speech_to_text",
+      "name": "Transcribe explicitly provided speech",
+      "category": "camera_microphone",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.window.insets",
+      "name": "Read current window insets and safe areas",
+      "category": "display_input",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.window.orientation",
+      "name": "Read current orientation and layout",
+      "category": "display_input",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.display.list",
+      "name": "List displays visible to ADAB",
+      "category": "display_input",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.input.devices",
+      "name": "List input devices visible to ADAB",
+      "category": "display_input",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.input.keyboard_visibility",
+      "name": "Check keyboard visibility in ADAB",
+      "category": "display_input",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.window.brightness",
+      "name": "Set ADAB window brightness",
+      "category": "display_input",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.window.keep_awake",
+      "name": "Keep the ADAB screen awake",
+      "category": "display_input",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.audio.play",
+      "name": "Play audio owned by ADAB",
+      "category": "audio_output",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.audio.pause",
+      "name": "Pause ADAB audio",
+      "category": "audio_output",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.audio.seek",
+      "name": "Seek in ADAB audio",
+      "category": "audio_output",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.audio.volume_adjust",
+      "name": "Adjust an approved audio stream’s volume",
+      "category": "audio_output",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.audio.text_to_speech",
+      "name": "Read text aloud",
+      "category": "audio_output",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.audio.vibrate",
+      "name": "Request a short vibration",
+      "category": "audio_output",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.wifi.current",
+      "name": "Read current Wi-Fi connection information",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.wifi.scan",
+      "name": "Find nearby Wi-Fi networks",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.bluetooth.scan",
+      "name": "Find nearby Bluetooth LE devices",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.cellular.signal",
+      "name": "Read approved mobile signal information",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.cellular.subscriptions",
+      "name": "Read approved mobile lines and subscriptions",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.wifi.request_network",
+      "name": "Request a Wi-Fi connection for a specific purpose",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.bluetooth.pair_companion",
+      "name": "Request companion-device pairing",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.bluetooth.read_gatt",
+      "name": "Read approved characteristics from a selected Bluetooth device",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.bluetooth.write_gatt",
+      "name": "Write a supported characteristic on a selected device",
+      "category": "wifi_bluetooth_cellular",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.nfc.write_ndef",
+      "name": "Write NDEF data to a selected NFC tag",
+      "category": "nfc",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.usb.enumerate",
+      "name": "List USB devices accessible to ADAB",
+      "category": "usb",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.usb.read_supported_device",
+      "name": "Read documented data from a selected USB device",
+      "category": "usb",
+      "minimum_api": 36,
+      "access": "user_selected_scope"
+    },
+    {
+      "id": "android.location.last_known",
+      "name": "Read the last known location and time",
+      "category": "location_sensors",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.location.track",
+      "name": "Track location within the approved scope",
+      "category": "location_sensors",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.location.geofence",
+      "name": "Register entry and exit for a selected area",
+      "category": "location_sensors",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.sensors.list",
+      "name": "List device sensors and specifications",
+      "category": "location_sensors",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.sensors.motion",
+      "name": "Read acceleration and rotation data",
+      "category": "location_sensors",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.sensors.environment",
+      "name": "Read supported environmental sensors",
+      "category": "location_sensors",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.sensors.step_count",
+      "name": "Read the sensor step count",
+      "category": "location_sensors",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.power.battery",
+      "name": "Check battery level and charging state",
+      "category": "battery_power",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.power.saver_status",
+      "name": "Check battery saver status",
+      "category": "battery_power",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.power.thermal_status",
+      "name": "Check device thermal status",
+      "category": "battery_power",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.power.interactive_status",
+      "name": "Check device interactive state",
+      "category": "battery_power",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.jobs.cancel",
+      "name": "Cancel an ADAB scheduled job",
+      "category": "background_jobs",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.jobs.status",
+      "name": "Check ADAB job status",
+      "category": "background_jobs",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.alarms.set_handoff",
+      "name": "Open the alarm screen with a time",
+      "category": "alarms_fgs",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.alarms.timer_handoff",
+      "name": "Open the timer screen with a duration",
+      "category": "alarms_fgs",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.alarms.cancel",
+      "name": "Cancel an alarm scheduled by ADAB",
+      "category": "alarms_fgs",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.fgs.stop",
+      "name": "Stop an ADAB foreground service",
+      "category": "alarms_fgs",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.projection.capture_frame",
+      "name": "Capture a frame from an approved screen",
+      "category": "media_projection",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.projection.stop",
+      "name": "Stop ADAB screen sharing",
+      "category": "media_projection",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.cast.disconnect",
+      "name": "Stop the current ADAB cast session",
+      "category": "casting_audio_routes",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.audio.output_pick",
+      "name": "Open the audio output picker",
+      "category": "casting_audio_routes",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.notifications.cancel_own",
+      "name": "Cancel an ADAB notification",
+      "category": "notifications",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.notifications.own_status",
+      "name": "Check ADAB notification status",
+      "category": "notifications",
+      "minimum_api": 36,
+      "access": "public_api"
+    },
+    {
+      "id": "android.notifications.read_allowed",
+      "name": "Read approved active notifications",
+      "category": "notifications",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.contacts.search",
+      "name": "Search contacts by name",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.contacts.page",
+      "name": "View the next page of contact results",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.contacts.choose_number",
+      "name": "Choose a specific number from a contact",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.calendar.query",
+      "name": "Read events within a selected period",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.contacts.create_reviewed",
+      "name": "Add a reviewed contact",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.contacts.update_reviewed",
+      "name": "Update a selected contact",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.calendar.update_reviewed",
+      "name": "Update a selected event",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.calendar.delete_reviewed",
+      "name": "Delete a selected event",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.sharing.share_handoff",
+      "name": "Open sharing for text prepared on this device",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.sharing.prepare_text_draft",
+      "name": "Deliver an AI-written draft to a selected app or website",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.sharing.share_media",
+      "name": "Open sharing for one photo or video",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.sharing.share_files",
+      "name": "Share multiple selected documents, images or videos",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.apps.open_by_name",
+      "name": "Open an installed app by its displayed name",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.browser.open_url",
+      "name": "Open an HTTPS link in Chrome or Samsung Internet",
+      "category": "apps_intents_settings",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.email.compose_handoff",
+      "name": "Open the email composer",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.maps.navigate_handoff",
+      "name": "Send a route to the selected maps app",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.calls.review_outgoing",
+      "name": "Review the outgoing number and line",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "role_gated"
+    },
+    {
+      "id": "android.calls.place_reviewed",
+      "name": "Place a call to a confirmed recipient",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "role_gated"
+    },
+    {
+      "id": "android.calls.status",
+      "name": "Check the status of an approved call",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "role_gated"
+    },
+    {
+      "id": "android.calls.answer_reviewed",
+      "name": "Answer a reviewed incoming call",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "role_gated"
+    },
+    {
+      "id": "android.calls.end_reviewed",
+      "name": "End a specifically selected call",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "role_gated"
+    },
+    {
+      "id": "android.calls.log_summary",
+      "name": "Summarize call history allowed by permissions and role",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "role_gated"
+    },
+    {
+      "id": "android.sms.send_reviewed",
+      "name": "Send a reviewed SMS",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "role_gated"
+    },
+    {
+      "id": "android.sms.status",
+      "name": "Check the delivery status of an ADAB message",
+      "category": "contacts_calendar_calls_sms",
+      "minimum_api": 36,
+      "access": "role_gated"
+    },
+    {
+      "id": "android.privacy.permission_settings",
+      "name": "Open the app permission settings",
+      "category": "permissions_privacy_accounts_clipboard_accessibility",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.accounts.authenticate_handoff",
+      "name": "Open user sign-in or authentication",
+      "category": "permissions_privacy_accounts_clipboard_accessibility",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.security.biometric_prompt",
+      "name": "Request on-device user authentication",
+      "category": "permissions_privacy_accounts_clipboard_accessibility",
+      "minimum_api": 36,
+      "access": "user_handoff"
+    },
+    {
+      "id": "android.clipboard.read_visible",
+      "name": "Read approved clipboard text while ADAB is open",
+      "category": "permissions_privacy_accounts_clipboard_accessibility",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.enterprise.policy_read",
+      "name": "Read policy status within the managed scope",
+      "category": "device_admin_work_profiles",
+      "minimum_api": 36,
+      "access": "managed_device"
+    },
+    {
+      "id": "android.enterprise.managed_config",
+      "name": "Read managed configuration assigned to ADAB",
+      "category": "device_admin_work_profiles",
+      "minimum_api": 36,
+      "access": "managed_device"
+    },
+    {
+      "id": "android.enterprise.install_managed",
+      "name": "Deploy an approved managed app",
+      "category": "device_admin_work_profiles",
+      "minimum_api": 36,
+      "access": "managed_device"
+    },
+    {
+      "id": "android.enterprise.kiosk_app",
+      "name": "Control ADAB kiosk mode within managed policy",
+      "category": "device_admin_work_profiles",
+      "minimum_api": 36,
+      "access": "managed_device"
+    },
+    {
+      "id": "android.enterprise.lock_work_profile",
+      "name": "Request a lock within the managed scope",
+      "category": "device_admin_work_profiles",
+      "minimum_api": 36,
+      "access": "managed_device"
+    },
+    {
+      "id": "android.health.steps",
+      "name": "Read steps for a selected period",
+      "category": "health",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.health.distance",
+      "name": "Read distance for a selected period",
+      "category": "health",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.health.heart_rate",
+      "name": "Read approved heart-rate records",
+      "category": "health",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.health.sleep",
+      "name": "Read approved sleep records",
+      "category": "health",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.health.workouts",
+      "name": "Read approved workout sessions",
+      "category": "health",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.health.write_owned",
+      "name": "Add an approved health record",
+      "category": "health",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.health.delete_owned",
+      "name": "Delete a health record created by ADAB",
+      "category": "health",
+      "minimum_api": 36,
+      "access": "user_permission"
+    },
+    {
+      "id": "android.accessibility.text_preferences",
+      "name": "Read accessibility and text settings applied to ADAB",
+      "category": "accessibility_user_features",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.accessibility.own_screen_semantics",
+      "name": "Inspect the accessibility structure of the ADAB screen",
+      "category": "accessibility_user_features",
+      "minimum_api": 36,
+      "access": "special_access"
+    },
+    {
+      "id": "android.security.unlock_bypass",
+      "name": "Bypass the lock screen or biometric authentication",
+      "category": "security_boundaries",
+      "minimum_api": 36,
+      "access": "blocked"
+    },
+    {
+      "id": "android.security.other_app_private_data",
+      "name": "Read other apps’ private data, keys or account tokens",
+      "category": "security_boundaries",
+      "minimum_api": 36,
+      "access": "blocked"
+    },
+    {
+      "id": "android.security.silent_permission_grant",
+      "name": "Skip system consent or role approval",
+      "category": "security_boundaries",
+      "minimum_api": 36,
+      "access": "blocked"
+    },
+    {
+      "id": "android.security.protected_screen_capture",
+      "name": "Force a capture of a protected screen",
+      "category": "security_boundaries",
+      "minimum_api": 36,
+      "access": "blocked"
+    },
+    {
+      "id": "android.security.arbitrary_code_exec",
+      "name": "Run AI input as arbitrary code or shell commands",
+      "category": "security_boundaries",
+      "minimum_api": 36,
+      "access": "blocked"
+    },
+    {
+      "id": "android.security.system_radio_force",
+      "name": "Force system radios or airplane mode to change",
+      "category": "security_boundaries",
+      "minimum_api": 36,
+      "access": "blocked"
+    },
+    {
+      "id": "android.security.other_app_arbitrary_control",
+      "name": "Arbitrarily control an app without an integration",
+      "category": "security_boundaries",
+      "minimum_api": 36,
+      "access": "blocked"
+    },
+    {
+      "id": "android.vehicle.diagnostics_read",
+      "name": "Read diagnostics from a selected vehicle",
+      "category": "vehicle_extensions",
+      "minimum_api": 36,
+      "access": "partner_adapter"
+    },
+    {
+      "id": "android.vehicle.status_read",
+      "name": "Check vehicle status through an official integration",
+      "category": "vehicle_extensions",
+      "minimum_api": 36,
+      "access": "partner_adapter"
+    },
+    {
+      "id": "android.vehicle.reversible_setting",
+      "name": "Change a supported reversible vehicle setting",
+      "category": "vehicle_extensions",
+      "minimum_api": 36,
+      "access": "partner_adapter"
+    },
+    {
+      "id": "android.vehicle.safety_controls",
+      "name": "Control safety functions such as driving, steering or braking",
+      "category": "vehicle_extensions",
+      "minimum_api": 36,
+      "access": "blocked"
+    },
+    {
+      "id": "android.partner.feature_discovery",
+      "name": "Discover features of registered partner apps",
+      "category": "partner_app_extensions",
+      "minimum_api": 36,
+      "access": "partner_adapter"
+    },
+    {
+      "id": "android.partner.inspection_read",
+      "name": "Inspect supported equipment or project status",
+      "category": "partner_app_extensions",
+      "minimum_api": 36,
+      "access": "partner_adapter"
+    },
+    {
+      "id": "android.partner.simulate",
+      "name": "Run and inspect a partner app simulation",
+      "category": "partner_app_extensions",
+      "minimum_api": 36,
+      "access": "partner_adapter"
+    },
+    {
+      "id": "android.partner.apply_reviewed_change",
+      "name": "Apply a limited partner app change after separate approval",
+      "category": "partner_app_extensions",
+      "minimum_api": 36,
+      "access": "partner_adapter"
+    },
+    {
+      "id": "android.camera.open_app",
+      "name": "Open the default camera app",
+      "category": "camera_microphone",
+      "minimum_api": 36,
+      "access": "platform_intent"
+    }
+  ]
+}

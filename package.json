@@ -1,0 +1,11 @@
+{
+  "name": "adab-developer-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "exports": "./src/client.mjs",
+  "scripts": { "test": "node --test", "demo": "node examples/demo.mjs", "mcp": "node examples/mcp.mjs" },
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.2", "zod": "4.6.7" }
+}

@@ -1,0 +1,29 @@
+name: ADAB sandbox access
+description: Request a project for testing the ADAB Business API
+title: "[Sandbox] "
+body:
+  - type: markdown
+    attributes:
+      value: "This request is public. Use a project name you can share. Submit credentials, customer data, personal information and security reports through a private channel."
+  - type: input
+    id: integration
+    attributes:
+      label: Public project name
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Integration and capability IDs
+      description: "Describe what you want to test. Include the public capability IDs where known."
+    validations:
+      required: true
+  - type: dropdown
+    id: access
+    attributes:
+      label: Requested scope
+      options:
+        - Compatibility queries
+        - Compatibility queries and a registered test executor
+    validations:
+      required: true
