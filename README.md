@@ -15,7 +15,7 @@ ADAB (Android Device AI Bridge) provides a public Android capability catalog, a 
 
 Clone the repository and run `npm ci` followed by `npm test` with Node.js 22 or later. Tests use synthetic responses and require no ADAB credentials.
 
-The [hosted sandbox health endpoint](https://sandbox-api.adab.work/healthz) is public. Authenticated requests and job delivery require a provisioned project. Open a [sandbox access request](https://github.com/seogongteak-dotcom/adab-developer-sdk/issues/new/choose) with your intended integration and capability IDs. Keep credentials and private project material out of public issues. The sandbox carries no ADAB business usage charges.
+The [hosted sandbox health endpoint](https://sandbox-api.adab.work/healthz) is public. Authenticated requests and job delivery require a provisioned project. Open a [sandbox access request](https://github.com/seogongteak-dotcom/adab-developer-sdk/issues/new/choose) with your intended integration and capability IDs. Keep credentials and private project material out of public issues. The free pilot supports up to 10 organizations at once. Each organization has 14 days of access and a monthly limit of up to 100 successful compatibility queries and 20 accepted job requests across its projects. Accepted jobs use the sandbox allowance even if the execution later fails. Sandbox activity carries no ADAB usage charges.
 
 After receiving your sandbox project credential via a private channel, set `ADAB_ORIGIN`, `ADAB_ORGANIZATION`, `ADAB_PROJECT`, and `ADAB_PROJECT_CREDENTIAL` in your server environment. Set the origin to `https://sandbox-api.adab.work` and run `npm run demo`. The demo submits the same lookup twice with one idempotency key and compares the returned receipt IDs.
 
